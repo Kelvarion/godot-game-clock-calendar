@@ -30,7 +30,7 @@ Limits: 2D-oriented game time only; no lighting, weather or scheduler in this sa
 
 ## How it was made
 
-Written with AI assistance and checked by automated tests.
+Made with AI tools: the code is written by AI and checked by automated tests.
 
 ## License
 
@@ -38,6 +38,8 @@ Written with AI assistance and checked by automated tests.
 
 ## More
 
+- Tutorial for the full kit: <https://kelvarionworks.com/assets/docs/day-night-weather/tutorial/>
+- Documentation: <https://kelvarionworks.com/assets/docs/day-night-weather/>
 - This sample on itch.io: <https://kelvarion.itch.io/godot-game-clock-calendar>
 - The full Day-Night, Seasons & Weather Kit (separate paid kit with day and night lighting, seeded weather with
   code-drawn effects, night lamps and a calendar scheduler, not in this repository):
